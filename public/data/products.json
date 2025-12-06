@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "Canon R5", 
+    "price": 120.000,
+    "category": "Cámaras",
+    "description": "La Canon R5 es una cámara profesional sin espejo, diseñada para fotografía y video híbridos",
+    "imageUrl": "/images/imagen1.png"
+  },
+  {
+    "id": 2,
+    "name": "Sony A7", 
+    "price": 68.000,
+    "category": "Cámaras",
+    "description": "Cámara mirrorless compacta y ligera de fotograma completo (full-frame)",
+    "imageUrl": "/images/imagen2.png"
+  },
+  {
+    "id": 3,
+    "name": "Canon 5Ds", 
+    "price": 88.000,
+    "category": "Cámaras",
+    "description": "Cámara DSLR profesional con sensor CMOS de alta resolución de 50.6 megapíxeles",
+    "imageUrl": "/images/imagen3.png"
+  },
+  {
+    "id": 4,
+    "name": "Sony A1", 
+    "price": 79.000,
+    "category": "Cámaras",
+    "description": "Cámara con sensor CMOS EXMOR RS de 50 MP con la posibilidad de llegar a los 30 fps.",
+    "imageUrl": "/images/imagen4.png"
+  }
+    
+]

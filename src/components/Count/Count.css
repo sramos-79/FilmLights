@@ -1,0 +1,44 @@
+.count-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: fit-content;
+  margin: 0 auto;
+  background-color: #f9f9f9;
+}
+
+.count-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.count-buttons span {
+  min-width: 30px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.btn {
+  padding: 5px 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #457b9d;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  background-color: #a8dadc;
+  cursor: not-allowed;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: #1d3557;
+}

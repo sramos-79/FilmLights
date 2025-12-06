@@ -1,0 +1,28 @@
+.product-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  border-radius: 30px;
+  text-align: center;
+  max-width: 400px;
+  background-color: #f8f676;
+}
+
+.product-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+}
+
+.product-title {
+  font-weight: bold;
+  font-size: 1rem;
+
+}
+
+.product-item p {
+  font-size: 0.9rem;
+}

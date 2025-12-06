@@ -1,0 +1,47 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header principal */
+header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f8f676; 
+  height: 20vh; /* alto del header */
+  color: #fff; 
+  box-shadow: none;
+  position: sticky;
+}
+
+/* Logo */
+header img {
+  height: 50px; /* ajusta logo */
+  width: auto;
+  padding-left: 20px;
+}
+
+/* Nav */
+header nav {
+  display: flex;
+  align-items: center;
+}
+
+header nav a {
+  color: #000000;
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: #f4a261; /* color al pasar el mouse */
+}
+
+:root{
+  padding-left: 1px;
+}

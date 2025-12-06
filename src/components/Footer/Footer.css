@@ -1,0 +1,8 @@
+footer {
+  width: 100%;
+  padding: 1rem 0;
+  text-align: center;
+  background-color: #000; /* negro */
+  color: #fff;           /* blanco */
+  font-size: 0.9rem;
+}
